@@ -1,33 +1,30 @@
-<p align="center">
-  <img src="assets/night-garden/entrance.webp" width="100%" alt="Night Garden, unhappyh2's corner of GitHub. A lantern lights the path to a greenhouse.">
-</p>
+<p><img src="assets/after-sound/cover.webp" width="100%" alt="After the Sound, a commonplace book by unhappyh2. A frog leaps over rings of indigo water."></p>
 
-## Hi, I'm unhappyh2.
+## A note from unhappyh2
 
-I'm a research student interested in recommender systems, AI agents, and software. I like the moment when a question becomes small enough to try in code. Sometimes that means testing an idea from a paper. Sometimes it means making a tool to help me read the next one.
+I'm a research student. I study how people find things they might like, build AI tools for reading papers, and write software. I also like Japanese haiku and English verse. Here are two poems I'd put on facing pages.
 
 [Browse my repositories ↗](https://github.com/unhappyh2?tab=repositories)
 
-### A page from my notebook
+### The pond
 
-<p>
-  <img src="assets/night-garden/notebook.webp" width="100%" alt="An open notebook, a pressed fern, and a pencil on the greenhouse desk after dark.">
-</p>
+> 古池や蛙飛びこむ水の音
+>
+> *An old pond — a frog jumps in. The sound of water.*
 
-> Two readers finish the same book. Should they get the same recommendation?
+[Matsuo Bashō · 松尾芭蕉](https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=mica_col05&pkey=0000000072)
 
-Maybe one came for the subject and the other for the author's voice. The reading log gets the same title either way. A bookseller might ask what each reader liked about it before reaching for the next book. I find myself asking what a recommender could learn from that conversation.
+There is a small pause at *ya*, just after “old pond.” For a moment the pond is all there is. By the end of the line, I can hear it.
 
-<details>
-<summary><strong>One more note, from the software side</strong></summary>
+### Over the hill
 
-A familiar moment when reading papers is remembering a method and forgetting where it appeared. That's the kind of job I'd like to hand to an AI assistant. Finding the passage matters to me just as much as getting an answer. Once the paper is open at the right page, I can follow the argument for myself.
+<p><img src="assets/after-sound/field.webp" width="100%" alt="A lone reaper in a Highland field. The cut lines of the grain echo the rings on the pond."></p>
 
-</details>
+> The music in my heart I bore,<br>
+> Long after it was heard no more.
 
-<br>
+[William Wordsworth · *The Solitary Reaper*](https://en.wikisource.org/wiki/Poems_%28Wordsworth%2C_1815%29/Volume_2/The_Solitary_Reaper)
 
-<p align="center">
-  <img src="assets/night-garden/lantern.svg" width="48" alt=""><br>
-  <em>I'll leave the light on.</em>
-</p>
+The speaker passes a woman singing as she cuts grain. He never learns what her song means. By the time he climbs the hill, he knows it well enough to carry it with him.
+
+I like turning back to the pond after that. The frog has already gone under, and I still hear the splash.
